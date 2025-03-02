@@ -15,7 +15,7 @@ Welcome to the Buy4U wiki!
 4. [Deliverable 4: ]()
  
 # Guía de estilos de programación
-[Guía de estilos](Guía de estilos de programación)
+[Guía de estilos](Guía_estilos_programación)
 
 # Reglas de programación
 [Reglas de programación]()
