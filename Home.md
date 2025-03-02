@@ -5,9 +5,7 @@ Welcome to the Buy4U wiki!
 ### Santiago Alexander Cárdenas Laverde
 
 # Descripción de la aplicación
-### Nuestro proyecto consiste en crear un e-commerce donde las personas puedan encontrar y comprar tecnología de forma fácil, rápida y segura. La idea es que cualquier usuario, sin importar su experiencia con compras en línea, pueda navegar sin problemas y hacer su compra con confianza.
-### Este proyecto nos permitirá aplicar lo que hemos aprendido en ingeniería de software para desarrollar una tienda en línea funcional, accesible y atractiva, brindando una buena experiencia a los clientes y facilitando el acceso a la tecnología.
-
+### Nuestro proyecto consiste en el desarrollo de una plataforma web de comercio electrónico enfocada en la venta de dispositivos electrónicos, ofreciendo una experiencia de compra fácil, rápida y segura. Su alcance incluirá la gestión de un catálogo de productos, un sistema de compras con carrito y pagos en línea, gestión de usuarios, así como un apartado para la administración de productos y ventas. Los actores involucrados son los clientes que adquieren los productos y los administradores que gestionan la tienda. Buy4U permitirá mejorar la accesibilidad y seguridad en la compra de tecnología, brindando una experiencia intuitiva y confiable a los usuarios, al mismo tiempo podríamos aplicar nuestros conocimientos que hemos adquirido en la materia.
 # Deliverables
  
 1. [Deliverable 1: Arquitectura MVC](Deliverable1)
