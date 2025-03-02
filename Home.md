@@ -19,3 +19,5 @@ Welcome to the Buy4U wiki!
 
 # Reglas de programación
 [Reglas de programación](Reglas_Programación)
+
+# [Funcionalidades interesantes]()
