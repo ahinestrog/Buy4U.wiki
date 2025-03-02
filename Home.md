@@ -5,7 +5,7 @@ Welcome to the Buy4U wiki!
 ### 3. Santiago Alexander Cárdenas Laverde
 
 # Descripción de la aplicación
-### Hola
+### Aquí va la descripción....
 
 # Deliverables
  
