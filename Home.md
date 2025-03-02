@@ -2,10 +2,10 @@ Welcome to the Buy4U wiki!
 
 # Deliverables
  
-1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/ahinestrog/ProyectoIntegrador1_Nomy/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
-2. [Deliverable 2: Solution design and Functionality preview](https://github.com/ahinestrog/ProyectoIntegrador1_Nomy/wiki/Deliverable-2:-Solution-design-and-Functionality-preview)
-3. [Deliverable 3: MVP](https://github.com/ahinestrog/ProyectoIntegrador1_Nomy/wiki/Deliverable-3:-MVP)
-4. [Deliverable 4: MVP + Documentation](https://github.com/ahinestrog/ProyectoIntegrador1_Nomy/wiki/Deliverable-4:-MVP---Documentation)
+1. [Deliverable 1: Arquitectura MVC]()
+2. [Deliverable 2: ]()
+3. [Deliverable 3: ]()
+4. [Deliverable 4: ]()
  
 # Reports
  
