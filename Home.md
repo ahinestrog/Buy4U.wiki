@@ -18,4 +18,4 @@ Welcome to the Buy4U wiki!
 [Guía de estilos](Guía_estilos_programación)
 
 # Reglas de programación
-[Reglas de programación]()
+[Reglas de programación](Reglas_Programación)
