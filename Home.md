@@ -21,7 +21,7 @@ Welcome to the Buy4U wiki!
 [Reglas de programación](Reglas_Programación)
 
 # Funcionalidades interesantes
-[Funcionalidades]()
+[Funcionalidades](interesting_features)
 
 # Pantallazos
 [Pantallazos]()
