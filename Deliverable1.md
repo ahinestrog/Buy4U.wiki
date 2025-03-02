@@ -8,4 +8,4 @@
 ![Top  Ing de soft (2)](https://github.com/user-attachments/assets/d531d8c1-1b31-4578-b999-1716f690b3fa)
 
 # 4. Diagrama de arquitectura
-![Top  Ing de soft - Diagrama MVT](https://github.com/user-attachments/assets/45a977d8-d18a-4eab-a73c-6ade459c82db)
+![Top  Ing de soft - Diagrama MVT](https://github.com/user-attachments/assets/314b5dfa-7274-480e-8618-3a59e5b203db)
