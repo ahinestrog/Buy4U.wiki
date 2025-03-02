@@ -24,4 +24,4 @@ Welcome to the Buy4U wiki!
 [Funcionalidades](interesting_features)
 
 # Pantallazos
-[Pantallazos](ScreenShots)
+[Pantallazos](Screenshots)
