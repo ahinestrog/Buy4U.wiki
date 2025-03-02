@@ -1,4 +1,11 @@
 Welcome to the Buy4U wiki!
+# Integrantes: 
+### 1. Alejandro Hinestroza Gómez
+### 2. Jennifer Andrea López Gómez
+### 3. Santiago Alexander Cárdenas Laverde
+
+# Descripción de la aplicación
+### Hola
 
 # Deliverables
  
