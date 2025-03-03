@@ -5,7 +5,7 @@ Welcome to the Buy4U wiki!
 ### Santiago Alexander Cárdenas Laverde
 
 # Descripción de la aplicación
-### Nuestro proyecto consiste en el desarrollo de una plataforma web de comercio electrónico enfocada en la venta de dispositivos electrónicos, ofreciendo una experiencia de compra fácil, rápida y segura. 
+Nuestro proyecto consiste en el desarrollo de una plataforma web de comercio electrónico enfocada en la venta de dispositivos electrónicos, ofreciendo una experiencia de compra fácil, rápida y segura. 
 
 # Deliverables
  
