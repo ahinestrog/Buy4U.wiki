@@ -15,7 +15,7 @@
 3. En la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre las diferentes apps.
 
 ### Templates
-1. En cada template extender siempre del archivo **base.html** a través del **extends**.
+1. En cada template extender siempre del archivo **base.html**.
 2. Referenciar siempre a las URLs bajo el alias que se le puso. 
 3. Usar filtros y etiquetas propias de django. Por ejemplo, los ciclos y los condiciones. 
 4. Utilizar el **block content** y el **endblock** en cada plantilla para mejorar la modularidad entre plantillas.
