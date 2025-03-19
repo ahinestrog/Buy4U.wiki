@@ -12,7 +12,7 @@
 ### Rutas (URLs)
 1. A todas las rutas se le deben poner un **alias** de forma que sea más legible cuando las invoquemos en los templates. 
 2. Evitar usar URLs estáticas, en vez de eso parametrizarlas, es decir, para cada ruta que requiera un valor (string, entero, ...) utilizar rutas dinámicas. Ejemplo: **'shop/product/<int:id>/**. 
-3. En la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre las diferentes apps.
+3. Separar el urlspatterns en cada app y luego, en la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre las diferentes apps.
 
 ### Templates
 1. En cada template extender siempre del archivo **base.html**.
