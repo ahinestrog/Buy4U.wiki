@@ -12,13 +12,13 @@
 ### Rutas (URLs)
 1. A todas las rutas se le deben poner un **alias** de forma que sea más legible cuando las invoquemos en los templates. 
 2. Evitar usar URLs estáticas, en vez de eso parametrizarlas, es decir, para cada ruta que requiera un valor (string, entero, ...) utilizar rutas dinámicas. Ejemplo: **'shop/product/<int:id>/**. 
-3. En la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre diferentes apps.
+3. En la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre las diferentes apps.
 
 ### Templates
-1. En cada template extender siempre del archivo **base.html**. 
+1. En cada template extender siempre del archivo **base.html** a través del **extends**.
 2. Referenciar siempre a las URLs bajo el alias que se le puso. 
 3. Usar filtros y etiquetas propias de django. Por ejemplo, los ciclos y los condiciones. 
-4. Utilizar el **block content** y el **endblock** en cada plantilla para mejorar la modularidad entre plantillas. 
+4. Utilizar el **block content** y el **endblock** en cada plantilla para mejorar la modularidad entre plantillas.
 
 ### Control de versiones
 1. Que cada commit tenga un nombre claro, conciso y descriptivo sobre la funcionalidad implementada. 
