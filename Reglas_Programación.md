@@ -6,4 +6,19 @@
 ### Vistas
 1. Cada vista debe tener asociado un template (archivo .html).
 2. Usar class-based views (CBVs) en lugar de funciones cuando sea posible.
-3. 
+3. Cada vista debe tener asociada una URL.
+4. En las vistas que lo requieran, deben ir una comprobación de autenticación se usuario. A manera de separar la vista del usuario final y la vista de administrador. 
+
+### Rutas (URLs)
+1. A todas las rutas se le deben poner un **alias** de forma que sea más legible cuando las invoquemos en los templates. 
+2. Evitar usar URLs estáticas, en vez de eso parametrizarlas, es decir, para cada ruta que requiera un valor (string, entero, ...) utilizar rutas dinámicas. Ejemplo: **'shop/product/<int:id>/**. 
+3. En la app principal utilizar **include()** en nuestro urls.py de forma que sean más fácil la agrupación de rutas entre diferentes apps.
+
+### Templates
+1. En cada template extender siempre del archivo **base.html**. 
+2. Referenciar siempre a las URLs bajo el alias que se le puso. 
+3. Usar filtros y etiquetas propias de django. Por ejemplo, los ciclos y los condiciones. 
+4. Utilizar el **block content** y el **endblock** en cada plantilla para mejorar la modularidad entre plantillas. 
+
+### Control de versiones
+1. Que cada commit tenga un nombre claro, conciso y descriptivo sobre la funcionalidad implementada. 
