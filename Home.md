@@ -21,7 +21,7 @@ Nuestro proyecto consiste en el desarrollo de una plataforma web de comercio ele
 [Reglas de programación](Reglas_Programación)
 
 # Funcionalidades interesantes
-[Funcionalidades](funcionalidades interesantes)
+[Funcionalidades](Funcionalidades Interesantes)
 
 # Pantallazos
 [Pantallazos](Pantallazos)
