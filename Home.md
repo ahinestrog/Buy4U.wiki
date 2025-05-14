@@ -10,7 +10,7 @@ Nuestro proyecto consiste en el desarrollo de una plataforma web de comercio ele
 # Deliverables
  
 1. [Deliverable 1: Arquitectura MVC](Deliverable1)
-2. [Diagrama MVT actualizado entrega 2: ](MVT_ACTUALIZADO)
+2. [Diagrama MVT actualizado entrega 2](MVT_ACTUALIZADO)
  
 # Guía de estilos de programación
 [Guía de estilos](Guía_estilos_programación)
